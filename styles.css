@@ -1,0 +1,400 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #191001;
+    color:white;
+    line-height: 1.5;
+    text-align: center;
+    padding-top: 50px;
+}
+
+#header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1;
+  background-color: #000000;
+  padding: 1.5rem;
+  padding-left: 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+#logo {
+    font-size: 1.8rem;
+    letter-spacing: 2px;
+    color:blanchedalmond;
+    font-family: Copperplate Gothic Light;
+}
+
+#navbar {
+  display: flex;
+  gap: 1.5rem;
+  padding-right: 1.5rem;
+  flex-wrap: wrap;
+}
+
+a {
+  text-decoration: none; 
+  color: blanchedalmond;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+#navbar a:hover {
+  text-decoration: none; 
+  color: rgb(255, 255, 255);
+  transform: scale(1.1);
+  transition: transform 0.3s ease;
+}
+
+#home {
+    position: relative;
+}
+
+#hero-img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+  max-height: 100vh;
+  margin-bottom: 1.5rem;
+}
+
+#hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 1.5rem;
+  text-align: center;
+  color: white;
+  text-shadow: 4px 4px 8px rgba(0, 0, 0, 1);
+  padding: 2rem 2rem;
+  border-radius: 32px;
+  backdrop-filter: blur(2px);
+}
+
+section {
+    scroll-margin-top: 130px;
+}
+
+.section-title {
+    font-size: 2.1rem;
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+    color: blanchedalmond;
+}
+
+table {
+    width: 85%;
+    border-collapse: collapse;
+    margin: 0 auto;
+    background-color: #2a1f0c;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    border: 1px solid #d2b48c;
+    margin-bottom: 4rem;
+}
+
+tr {
+    border-bottom: 1px solid #d2b48c;
+}
+
+tr:last-child {
+    border-bottom: none;
+}
+
+td {
+    padding: 1.5rem;
+    font-size: 1.4rem;
+    color: #fff8e7;
+    border-right: 1px solid #d2b48c;
+    text-align: center;
+    vertical-align: middle;
+}
+
+td:last-child {
+    border-right: none;
+}
+
+td:first-child {
+    font-weight: bold;
+    color: #ffdab9;
+    width: 15%;
+}
+
+td:nth-child(2) {
+    width: 45%;
+    font-weight: normal;
+    line-height: 1.6;
+    color: #f5f0e6;
+}
+
+td:nth-child(3) {
+    font-weight: bold;
+    color: #ffd700;
+    width: 12%;
+    text-align: center;
+}
+
+td img {
+    border-radius: 12px;
+    width: 300px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.6);
+}
+
+#drinks{
+  font-size: 1.5rem;
+  color: blanchedalmond;
+  text-align:left;
+  width: 80%;
+  height: 25rem;
+  display:flex;
+  justify-content: space-evenly;
+  margin: 0 auto;
+  line-height: 5rem;
+  margin-bottom: -2rem;
+}
+
+#suggest-meal{
+  background-color: #2a1f0c;
+  border: 1px solid #d2b48c;
+  border-radius: 8px;
+  color: white;
+  font-size: 1.1rem;
+  padding: 0.8rem 1.4rem;
+  cursor: pointer;
+  margin-bottom: 1rem;
+}
+
+#suggest-meal:hover {
+  background-color: #3a2c18;
+  transform: scale(1.05);
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+#meal-suggestion {
+    margin: 20px;
+    padding: 15px;
+    font-size: 1.5rem;
+    background-color: #3a2c18;
+    border-radius: 5px;
+    font-weight: bold;
+    color: white; 
+}
+
+#contact {
+  font-size: 1.2rem;
+  margin-top: 2rem;
+  display: flex;
+  background-color: #000000;
+  padding: 2rem;
+  justify-content: space-around;
+}
+
+/* Tablet responsiveness */
+@media screen and (max-width: 768px) {
+  body {
+    padding-top: 90px;
+  }
+  
+  #header {
+    padding-left: 1.5rem;
+    padding-right: 1.5rem;
+    flex-direction: column;
+    gap: 1rem; 
+    text-align: center;
+  }
+  
+  #navbar {
+    padding-right: 0;
+    justify-content: center; 
+    gap: 1rem; 
+  }
+  
+  #navbar a {
+    font-size: 1rem;
+  }
+  
+  #hero-text {
+    font-size: 1.2rem;
+    padding: 1.5rem;
+    width: 90%;
+  }
+  
+  #hero-text h1 {
+    font-size: 1.8rem;
+  }
+  
+  section {
+    scroll-margin-top: 120px;
+  }
+  
+  table {
+    width: 95%;
+  }
+  
+  td {
+    padding: 1rem;
+    font-size: 1rem;
+  }
+  
+  td:first-child {
+    font-size: 1.1rem;
+  }
+  
+  td:nth-child(2) {
+    font-size: 1rem;
+  }
+  
+  td:nth-child(3) {
+    font-size: 1.1rem;
+  }
+  
+  td img {
+    width: 180px;
+    height: 120px;
+  }
+  
+  #drinks {
+    display: block;
+    width: 90%;
+    height: auto;
+    font-size: 1.3rem;
+    line-height: 3rem;
+    text-align: center;
+  }
+  
+  #drinks ul {
+    width: 100%;
+    margin-bottom: 2rem;
+    list-style: none;
+  }
+  
+  #contact {
+    font-size: 1rem;
+    padding: 1.5rem;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+  }
+}
+
+/* Mobile responsiveness */
+@media screen and (max-width: 480px) {
+  body {
+    padding-top: 110px;
+  }
+  
+  #header {
+    padding: 1rem;
+  }
+  
+  #navbar {
+    flex-direction: column; 
+    align-items: center; 
+    gap: 0.8rem; 
+    width: 100%; 
+  }
+  
+  #navbar a {
+    font-size: 1.1rem; 
+    padding: 0.3rem 0;
+    display: inline-block;
+    width: 100%; 
+  }
+  
+  #logo {
+    font-size: 1.6rem;
+  }
+  
+  #hero-text {
+    font-size: 1rem;
+    padding: 1rem;
+    width: 95%;
+  }
+  
+  #hero-text h1 {
+    font-size: 1.5rem;
+  }
+  
+  #hero-text p {
+    font-size: 0.9rem;
+  }
+  
+  section {
+    scroll-margin-top: 110px;
+  }
+  
+  table {
+    width: 98%;
+  }
+  
+  td {
+    display: block;
+    width: 100% !important;
+    border-right: none;
+    border-bottom: 1px solid #d2b48c;
+    text-align: center;
+    padding: 1rem;
+  }
+  
+  td:last-child {
+    border-bottom: none;
+  }
+  
+  td:first-child {
+    font-size: 1.2rem;
+    background-color: #3a2c18;
+  }
+  
+  td:nth-child(2) {
+    font-size: 1rem;
+  }
+  
+  td:nth-child(3) {
+    font-size: 1.2rem;
+  }
+  
+  td img {
+    width: 220px;
+    height: 140px;
+    margin: 0 auto;
+  }
+  
+  #drinks {
+    display: block;
+    width: 95%;
+    height: auto;
+    font-size: 1.2rem;
+    line-height: 2.5rem;
+    text-align: center;
+  }
+  
+  #drinks ul {
+    width: 100%;
+    text-align: center;
+    margin-bottom: 1.5rem;
+    list-style: none;
+  }
+  
+  #drinks ul:last-child {
+    margin-bottom: 0;
+  }
+  
+  #contact {
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.2rem;
+    font-size: 0.95rem;
+  }
+}
